@@ -105,3 +105,9 @@ body {
 .btn-contact:hover {
   background: #005a3c;
 }
+
+.icono-red {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
