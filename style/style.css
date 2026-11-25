@@ -111,3 +111,16 @@ body {
   height: 18px;
   vertical-align: middle;
 }
+
+.btn-pdf {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  margin-left: 0.5rem;
+}
+
+@media print {
+  .no-imprimir {
+    display: none;
+  }
+}
