@@ -1,4 +1,4 @@
-/* Plantilla básica de CV personal — Práctica 11 Git */
+/* CV personal, versión rosita */
 
 *,
 *::before,
@@ -8,19 +8,22 @@
 
 body {
   margin: 0;
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
   line-height: 1.6;
-  color: #1a1a1a;
-  background: #f4f6f8;
+  color: #4a2a3a;
+  background: #ffe4ef;
+  background-image: radial-gradient(#ffc2da 2px, transparent 2px);
+  background-size: 28px 28px;
 }
 
 .cv {
   max-width: 720px;
-  margin: 2rem auto;
+  margin: 2.5rem auto;
   padding: 2rem;
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  background: #fffafc;
+  border: 3px solid #f7a8c8;
+  border-radius: 28px;
+  box-shadow: 8px 8px 0 #f7a8c8;
 }
 
 .cv-header {
@@ -29,7 +32,7 @@ body {
   align-items: flex-start;
   margin-bottom: 2rem;
   padding-bottom: 1.5rem;
-  border-bottom: 2px solid #007854;
+  border-bottom: 3px dashed #f7a8c8;
 }
 
 .cv-photo {
@@ -37,35 +40,37 @@ body {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #007854;
+  object-position: center 35%;
+  border: 5px solid #ff7eb3;
+  box-shadow: 0 0 0 6px #ffe4ef;
   flex-shrink: 0;
 }
 
 .cv-intro h1 {
   margin: 0 0 0.25rem;
-  font-size: 1.75rem;
-  color: #005a3c;
+  font-size: 2rem;
+  color: #d6336c;
 }
 
 .cv-role {
   margin: 0 0 0.75rem;
   font-size: 0.95rem;
-  color: #555;
+  color: #a05a7a;
 }
 
 .cv-bio {
   margin: 0 0 0.75rem;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .cv-email a {
-  color: #007854;
+  color: #d6336c;
   text-decoration: none;
   font-weight: 600;
 }
 
 .cv-email a:hover {
-  text-decoration: underline;
+  text-decoration: underline wavy;
 }
 
 .cv-section {
@@ -73,11 +78,9 @@ body {
 }
 
 .cv-section h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.1rem;
-  color: #005a3c;
-  border-bottom: 1px solid #e0e0e0;
-  padding-bottom: 0.25rem;
+  margin: 0 0 0.6rem;
+  font-size: 1.2rem;
+  color: #d6336c;
 }
 
 .cv-section ul {
@@ -89,34 +92,63 @@ body {
   margin-bottom: 0.35rem;
 }
 
-/* Botón de contacto (feature en rama experimental) */
+/* Habilidades en forma de etiquetas */
+.cv-section .habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.habilidades li {
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+  background: #ffd6e7;
+  border: 2px solid #ff7eb3;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cv-footer {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #a05a7a;
+}
+
+/* Botones */
 .btn-contact {
   display: inline-block;
   margin-top: 0.5rem;
   padding: 0.6rem 1.2rem;
-  background: #007854;
+  background: #ff7eb3;
   color: #fff !important;
   text-decoration: none !important;
-  border-radius: 6px;
-  font-weight: 600;
-  transition: background 0.2s;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 #d6336c;
+  transition: transform 0.15s, box-shadow 0.15s;
 }
 
 .btn-contact:hover {
-  background: #005a3c;
-}
-
-.icono-red {
-  width: 18px;
-  height: 18px;
-  vertical-align: middle;
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #d6336c;
 }
 
 .btn-pdf {
   border: none;
   cursor: pointer;
   font: inherit;
+  font-weight: 700;
   margin-left: 0.5rem;
+}
+
+.icono-red {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
 }
 
 @media print {
